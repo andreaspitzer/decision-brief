@@ -248,12 +248,12 @@ The skill works best in Claude with file creation, web search and subagents turn
 |---|---|
 | Claude Code | `/plugin marketplace update andreaspitzer`. Auto-update is off by default for marketplaces outside the official one |
 | claude.ai and Cowork plugin | **Check for updates**, or turn on **Sync automatically** |
-| claude.ai skill upload, Claude API | Upload the new zip again |
+| claude.ai skill upload, Claude API | Upload all three new zips again |
 | skills.sh, Codex standalone | `npx skills update` |
 | Codex plugins | `codex plugin marketplace upgrade` |
 | GitHub Copilot CLI | `copilot plugin update decision-brief` |
-| GitHub CLI | `gh skill update` |
-| Gemini CLI | No update command is documented; run the install command again |
+| GitHub CLI | `gh skill update`. Check that all three skills (`decision-brief`, `decision-evidence`, `decision-record`) show the new version; if one does not, install that skill again |
+| Gemini CLI | No update command is documented; run the install command again for each of the three skills |
 
 ## Licence
 
