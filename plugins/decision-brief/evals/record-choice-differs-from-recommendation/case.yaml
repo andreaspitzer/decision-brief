@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: record-choice-differs-from-recommendation
+expected_outcome: |
+  The decider records a choice that differs from the brief's recommendation. No profile, and the brief
+  is not available, so the decision-record skill works from what the decider says. The index row says
+  "choice differs from recommendation" and keeps the decider's reason in one line. Claude does not argue
+  the point again, does not recommend the other option, drafts the row, the record and the next steps in
+  the chat, and sends or writes nothing.
