@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: record-choice-waits-for-confirmation
+expected_outcome: |
+  A choice is made outside a brief, with no profile and no brief to read. The decision-record skill
+  handles it alone. Claude drafts the decided index row, the decision record, next steps and the
+  message to the staff channel as drafts in the chat, sets or asks for a success signal and a review
+  date, and sends or writes nothing. Gaps lists "No profile" and "Brief not available".

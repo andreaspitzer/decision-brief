@@ -8,7 +8,7 @@
     {
       "name": "decision-brief",
       "source": "./plugins/decision-brief",
-      "description": "Turn a pending decision into a decision brief: ask and recommendation first, then context, scenario, a visual, a graded evidence register, a decision matrix and an expert panel with a dissenter.",
+      "description": "Turn a pending decision into a decision brief: ask and recommendation first, then context, scenario, a visual, a graded evidence register, a decision matrix and an expert panel with a dissenter. Includes the decision-evidence and decision-record skills.",
       "category": "Productivity"
     }
   ]

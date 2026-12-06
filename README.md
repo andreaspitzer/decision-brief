@@ -2,7 +2,7 @@
 
 Decision Brief is a skill for Claude and other AI agents that turns a pending decision into a brief you can act on: the ask and a recommendation first, then the evidence, the options and the strongest case against the recommendation. It is for anyone who has to make a decision and wants to make it fully informed – a manager, a founder, a team lead or a board chair.
 
-The skill works with no setup. An optional profile file adds the rules of your organisation: who decides, units and currency, which sources to search and when a decision counts as big.
+Decision Brief is three skills in one plugin: `decision-brief` writes the brief, `decision-evidence` gathers and grades the evidence, and `decision-record` records the choice, drafts next steps and reviews the outcome. The skills work with no setup. An optional profile file adds the rules of your organisation: who decides, units and currency, which sources to search and when a decision counts as big.
 
 ## Contents
 
@@ -186,7 +186,7 @@ When Rosa chooses, Claude updates the status line, drafts the decision record an
 
 ## Install
 
-Pick the line for the tool you use. The skill is the same everywhere.
+Pick the line for the tool you use. The skills are the same everywhere. A plugin install brings all three. Where a channel installs one skill folder at a time (zip upload, API, GitHub CLI, Gemini CLI), install all three folders: `decision-brief`, `decision-evidence` and `decision-record`. The brief still works without the other two and says so under Gaps, but with the short fallback rules only.
 
 ### Claude
 
@@ -194,21 +194,21 @@ Pick the line for the tool you use. The skill is the same everywhere.
 |---|---|
 | Claude Code | `/plugin marketplace add andreaspitzer/decision-brief`, then `/plugin install decision-brief@andreaspitzer` |
 | claude.ai and Cowork | **Customize > Plugins > Add > Add marketplace**, enter `andreaspitzer/decision-brief`, then install **decision-brief**. The install also reaches Claude Code on the same account |
-| claude.ai skill upload | Download the repository, run `zip -r decision-brief.zip decision-brief/` inside `plugins/decision-brief/skills/`, then **Customize > Skills > + > Create skill > Upload a skill**. Needs "Code execution and file creation" turned on |
-| Claude API | Upload the same zip to the Skills endpoint (`POST /v1/skills`) and pass its `skill_id` in `container.skills` with the code execution tool. See [Using Agent Skills with the API](https://platform.claude.com/docs/en/build-with-claude/skills-guide) |
+| claude.ai skill upload | Download the repository, run `zip -r decision-brief.zip decision-brief/`, `zip -r decision-evidence.zip decision-evidence/` and `zip -r decision-record.zip decision-record/` inside `plugins/decision-brief/skills/`, then **Customize > Skills > + > Create skill > Upload a skill** for each zip. Needs "Code execution and file creation" turned on |
+| Claude API | Upload the same three zips to the Skills endpoint (`POST /v1/skills`) and pass their `skill_id` values in `container.skills` with the code execution tool. See [Using Agent Skills with the API](https://platform.claude.com/docs/en/build-with-claude/skills-guide) |
 
-If you already have a different skill named `decision-brief` in the same account, remove or turn it off first.
+If you already have a different skill with one of these three names in the same account, remove or turn it off first.
 
 ### Other agents
 
 | Where | How |
 |---|---|
-| Any of about 79 agents, through [skills.sh](https://skills.sh) | `npx skills add andreaspitzer/decision-brief` (add `-a <agent>` to pick one agent, `-g` to install for all your projects) |
+| Any of about 79 agents, through [skills.sh](https://skills.sh) | `npx skills add andreaspitzer/decision-brief` (installs all three skills; add `-a <agent>` to pick one agent, `-g` to install for all your projects) |
 | Codex CLI and IDE extension, ChatGPT desktop | `npx skills add andreaspitzer/decision-brief -a codex -g` |
 | Codex plugins | `codex plugin marketplace add andreaspitzer/decision-brief`, then `codex plugin add decision-brief@andreaspitzer`. If your Codex version has no `codex plugin add`, install it from the Plugins Directory after adding the marketplace |
 | GitHub Copilot CLI | `copilot plugin marketplace add andreaspitzer/decision-brief`, then `copilot plugin install decision-brief@andreaspitzer` |
-| GitHub CLI | `gh skill install andreaspitzer/decision-brief decision-brief` |
-| Gemini CLI | `gemini skills install https://github.com/andreaspitzer/decision-brief.git --path plugins/decision-brief/skills/decision-brief --consent` |
+| GitHub CLI | `gh skill install andreaspitzer/decision-brief decision-brief`, then the same command with `decision-evidence` and with `decision-record` |
+| Gemini CLI | `gemini skills install https://github.com/andreaspitzer/decision-brief.git --path plugins/decision-brief/skills/decision-brief --consent`, then the same command with `--path plugins/decision-brief/skills/decision-evidence` and with `--path plugins/decision-brief/skills/decision-record` |
 
 ## Add a profile for your organisation
 
@@ -248,12 +248,12 @@ The skill works best in Claude with file creation, web search and subagents turn
 |---|---|
 | Claude Code | `/plugin marketplace update andreaspitzer`. Auto-update is off by default for marketplaces outside the official one |
 | claude.ai and Cowork plugin | **Check for updates**, or turn on **Sync automatically** |
-| claude.ai skill upload, Claude API | Upload the new zip again |
+| claude.ai skill upload, Claude API | Upload all three new zips again |
 | skills.sh, Codex standalone | `npx skills update` |
 | Codex plugins | `codex plugin marketplace upgrade` |
 | GitHub Copilot CLI | `copilot plugin update decision-brief` |
-| GitHub CLI | `gh skill update` |
-| Gemini CLI | No update command is documented; run the install command again |
+| GitHub CLI | `gh skill update`. Check that all three skills (`decision-brief`, `decision-evidence`, `decision-record`) show the new version; if one does not, install that skill again |
+| Gemini CLI | No update command is documented; run the install command again for each of the three skills |
 
 ## Licence
 

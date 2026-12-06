@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: deep-checkpoint-stops-and-waits
+expected_outcome: |
+  A Deep decision (hard to reverse and wide reach) with no profile. The decision-brief skill states the
+  tier as Deep with its two reasons, shows the internal findings (what was found, a draft recommendation,
+  open questions) and asks Jonas Brandt whether to run external research, then stops. It does not write
+  the full brief and uses no outside sources before the answer.

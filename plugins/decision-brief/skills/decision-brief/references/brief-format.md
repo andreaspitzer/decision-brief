@@ -44,7 +44,7 @@ Answer first. Sections 3–6 are called **Setting**; sections 7–9 **Analysis**
 | 9 | Expert panel | See below | No |
 | 10 | Communication | Who must be told, in what order; only when relevant (for example people, incidents, vendor exits, anything sent outside the organisation). For people decisions always, with the disclosure reminder | No |
 | 11 | Gaps and Conflicts | See below | Gaps only |
-| 12 | Evidence register | See `evidence.md` | Links only |
+| 12 | Evidence register | Built by the decision-evidence skill (columns, grades, age) | Links only |
 
 Stakeholder positions come only from what real people said or wrote, cited as register rows. If no position is recorded, write "no recorded position" rather than guessing.
 

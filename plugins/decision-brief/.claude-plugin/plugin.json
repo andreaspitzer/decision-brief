@@ -1,7 +1,7 @@
 {
   "name": "decision-brief",
-  "version": "0.1.0",
-  "description": "Turn a pending decision into a decision brief: ask and recommendation first, then context, scenario, a visual, a graded evidence register, a decision matrix and an expert panel with a dissenter.",
+  "version": "0.2.0",
+  "description": "Turn a pending decision into a decision brief: ask and recommendation first, then context, scenario, a visual, a graded evidence register, a decision matrix and an expert panel with a dissenter. Includes the decision-evidence and decision-record skills.",
   "author": {
     "name": "Andreas Pitzer"
   },
