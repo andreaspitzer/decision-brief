@@ -128,7 +128,7 @@ When several decisions arrive together (from a sweep of an inbox, a scheduled ru
 | Rule | Detail |
 |---|---|
 | Minimise | Use only the personal data this decision needs |
-| Special categories | Health, religion, union membership, ethnicity, sexual orientation and similar only when directly relevant and lawful; say why. Otherwise leave them out and say so |
+| Special categories | Health, religion, union membership, ethnicity, sexual orientation and similar are not used, recorded or weighed, even when the decider mentions them: no register row, no stakeholder row, no matrix cell, no reason for or against an option. The brief says once, in one line, that they were left out. Only exception: the decider gives a reason that makes one directly relevant and lawful (for example the decision is about a union representative's role); the brief then names that reason where it uses the item. A legal question the item would raise (for example whether a collective agreement covers the role) is asked about the role, never about the person |
 | Human decides | The brief supports the decider and never decides. A qualified person reviews the recommendation and can change it |
 | Disclosure | The Communication section reminds the decider to tell the affected person that AI helped prepare the decision |
 | Shared places | Index rows, batch flags and digests show only "People decision", role and team, never the person |
